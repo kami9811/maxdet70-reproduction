@@ -1,0 +1,6 @@
+name = "GramDeficitProof"
+version = "1.0.0"
+defaultTargets = ["GramDeficit"]
+
+[[lean_lib]]
+name = "GramDeficit"
